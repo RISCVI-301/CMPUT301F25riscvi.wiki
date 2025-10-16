@@ -33,4 +33,4 @@ This is the Wiki for the CMPUT 301 Project made by Team RISCVI during the Fall 2
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+   https://github.com/RISCVI-301/CMPUT301F25riscvi
