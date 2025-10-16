@@ -1,0 +1,36 @@
+# Welcome to the *EventEase* wiki! 
+
+This is the Wiki for the CMPUT 301 Project made by Team RISCVI during the Fall 2025 semester at the University of Alberta.
+
+---
+
+## 🧑‍💻 Team Members
+
+| Name | CCID |
+|------|------|
+| Swayam Sagar | swayam2 |
+| Sanika Verma | sanika3 |
+| Affan Nazir | mnazir1 |
+| Muhammad Zain Asad |  masad4|
+| Basvi Chunara | basviyog |
+| Muhammad Salaar Butt | msbutt1 |
+
+---
+
+## 📆 Project Milestones
+
+- **Part 1**
+  - [Team Members](./Team-Members)
+- **Part 2**
+  - [CRC Cards](./CRC-Cards)
+  - [Product Backlog](./Product-Backlog)
+  - [User Interface Mockups and Storyboard Sequences](./UI-Mockups)
+
+
+---
+
+## ⚙️ Installation Guide
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
