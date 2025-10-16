@@ -20,7 +20,7 @@ This is the Wiki for the CMPUT 301 Project made by Team RISCVI during the Fall 2
 ## 📆 Project Milestones
 
 - **Part 1**
-  - [Team Members](./Team-Members)
+  - [Team Members]
 - **Part 2**
   - [CRC Cards](./CRC-Cards)
   - [Product Backlog](./Product-Backlog)
