@@ -24,7 +24,7 @@ This is the Wiki for the CMPUT 301 Project made by Team RISCVI during the Fall 2
 - **Part 2**
   - [CRC Cards](./CRC-Cards)
   - [Product Backlog](https://github.com/RISCVI-301/CMPUT301F25riscvi/issues)
-  - [User Interface Mockups and Storyboard Sequences](./UI-Mockups)
+  - [User Interface Mockups and Storyboard Sequences](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 
 
 ---
