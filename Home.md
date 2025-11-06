@@ -26,6 +26,9 @@ This is the Wiki for the CMPUT 301 Project made by Team RISCVI during the Fall 2
   - [Product Backlog](https://github.com/RISCVI-301/CMPUT301F25riscvi/issues)
   - [UI Mockups](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/User-Interface-Mockups)
   - [Storyboard Sequences](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/Storyboard-Sequences)
+- **Part 3** (to be updated)
+  - CRC Cards
+  - User Stories for halfway checkpoint
 
 
 ---
