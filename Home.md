@@ -28,8 +28,8 @@ This is the Wiki for the CMPUT 301 Project made by Team RISCVI during the Fall 2
   - [Storyboard Sequences](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/Storyboard-Sequences)
 - **Part 3** (to be updated)
   - CRC Cards
-  - [UML Diagram Based on Codebase](https://docs.google.com/document/d/1vlrmZOYmjv4kE5E0YKDdwMZdQCA4R6_nbt3BIYRnj9Y/edit?usp=sharing)
-  - [User Stories for halfway checkpoint](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/Updated-UML-Diagrams-Based-On-Current-Codebase)
+  - [UML Diagram Based on Codebase](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/Updated-UML-Diagrams-Based-On-Current-Codebase)
+  - [User Stories for halfway checkpoint](https://docs.google.com/document/d/1vlrmZOYmjv4kE5E0YKDdwMZdQCA4R6_nbt3BIYRnj9Y/edit?usp=sharing)
   - [Updated Storyboard Sequence](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/Updated-Stroryboard-Sequences)
 
 ---
