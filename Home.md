@@ -27,6 +27,7 @@ This is the Wiki for the CMPUT 301 Project made by Team RISCVI during the Fall 2
   - [UI Mockups](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/User-Interface-Mockups)
   - [Storyboard Sequences](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/Storyboard-Sequences)
 - **Part 3** (to be updated)
+  - [Addressing TA Feedback](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/Addressing-TA-Feedback)
   - CRC Cards
   - [UML Diagram Based on Codebase](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/Updated-UML-Diagrams-Based-On-Current-Codebase)
   - [User Stories for halfway checkpoint](https://docs.google.com/document/d/1vlrmZOYmjv4kE5E0YKDdwMZdQCA4R6_nbt3BIYRnj9Y/edit?usp=sharing)
