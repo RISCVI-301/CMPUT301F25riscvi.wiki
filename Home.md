@@ -33,6 +33,7 @@ This is the Wiki for the CMPUT 301 Project made by Team RISCVI during the Fall 2
   - [User Stories for halfway checkpoint](https://docs.google.com/document/d/1vlrmZOYmjv4kE5E0YKDdwMZdQCA4R6_nbt3BIYRnj9Y/edit?usp=sharing)
   - [Updated Storyboard Sequence](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/Updated-Stroryboard-Sequences)
   - [Sprint Planning and Review](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/Sprint-Planning-and-Review)
+  - [Updated CRCs](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/UPDATED-CRCs)
 ---
 
 ## ⚙️ Installation Guide
