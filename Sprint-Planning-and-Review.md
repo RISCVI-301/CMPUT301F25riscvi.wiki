@@ -1,6 +1,7 @@
 # Sprint Planning & Weekly Reviews
 
 **TA Mentor:** Imgyeong Lee
+
 **Cadence:** Weekly sprints anchored on Tuesday lab meetings  
 **Location:** Tuesday Lab  
 **Project:** Community Event Lottery App (mobile)
