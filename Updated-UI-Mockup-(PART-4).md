@@ -1,4 +1,4 @@
-# UI Mockup
+# Updated UI Mockup (PART 4)
 ![Profile](https://github.com/user-attachments/assets/be198781-ddae-48bd-81dd-136e4f8efbb7)
 ![2nd](https://github.com/user-attachments/assets/df26cb62-fd64-42d9-8c3b-f1a2a283aea5)
 ![3rd](https://github.com/user-attachments/assets/f13b39a0-2415-4c67-9c09-4f29f52676ef)
