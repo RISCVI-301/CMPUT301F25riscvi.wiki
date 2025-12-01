@@ -38,7 +38,7 @@ This is the Wiki for the CMPUT 301 Project made by Team RISCVI during the Fall 2
   - [UML Diagram Based on Codebase](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/Final-UML-Class-Diagram-Based-on-CodeBase)
   - [Updated Storyboard Sequence](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/Updated-Stroryboard-Sequence-(PART-4))
   - Updated UI mockups
-  - Sprint Planning and Review
+  - [Sprint Planning and Review](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/Sprint-Planning-and-Review)
   - Updated CRCs
 ---
 
