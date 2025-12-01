@@ -1,4 +1,4 @@
-[Updated Storyboard Sequence (PART 4)](https://www.figma.com/design/dGE7EkF4IBKGhArnlvAkxZ/Part-4---Storyboard?node-id=0-1&t=XOBC58XWYzAZqkMy-1)
+To view the entire design file in please visit [this](https://www.figma.com/design/dGE7EkF4IBKGhArnlvAkxZ/Part-4---Storyboard?node-id=0-1&t=XOBC58XWYzAZqkMy-1) url.
 
 
 # Citation for Software Used:
