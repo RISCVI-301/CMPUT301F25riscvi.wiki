@@ -39,7 +39,7 @@ This is the Wiki for the CMPUT 301 Project made by Team RISCVI during the Fall 2
   - [Updated Storyboard Sequence](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/Updated-Stroryboard-Sequence-(PART-4))
   - Updated UI mockups
   - [Sprint Planning and Review](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/Sprint-Planning-and-Review)
-  - Updated CRCs
+  - [Updated CRCs](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/Final-CRC)
 ---
 
 ## ⚙️ Installation Guide
