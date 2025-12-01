@@ -8,5 +8,3 @@ To view the entire design file in please visit [this](https://www.figma.com/desi
 Used [Figma](https://www.figma.com) to create the Storyboard sequence
 
 
-
-(final updates left)
