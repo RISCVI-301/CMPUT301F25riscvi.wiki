@@ -1,4 +1,4 @@
-# UPDATED STORYBOARD SEQUENCE (Part-4)
+# UPDATED STORYBOARD SEQUENCE (PART 4)
 ![STORYBOARD SEQUENCE](https://github.com/user-attachments/assets/225a2be0-ace8-44fa-b4d8-e89fd9201141)
 
 
