@@ -159,8 +159,101 @@ Add simple audit log for notifications (foundation for **US 03.08.01**). Optiona
 
 ---
 
+## 11 November 2025 — Reading Week (No Lab)
+
+**Attendance:** N/A — Reading Week (no classes)  
+**TA:** —  
+
+### Sprint Review (Nov 4 → Nov 11)
+- No formal lab. Team members informally progressed **Part 4 (Final checkpoint)** preparation and tidied minor UI items.
+
+### Sprint Planning (next week: Nov 11 → Nov 18)
+- **Entrant (Zain & Salaar)**
+  - **US 01.01.02** — Leave waiting list.  
+  - **US 01.04.02** — Receive notification when *not* chosen.  
+  - **US 01.04.03** — Opt out of notifications (settings toggle).
+- **Organizer (Basvi & Sanika)**
+  - **US 02.03.01** — Optionally limit max entrants on waiting list.  
+  - **US 02.06.02** — View list of cancelled entrants.  
+  - **US 02.06.04** — Cancel entrants that did not sign up in time.
+- **Admin (Affan & Swayam)**
+  - **US 03.08.01** — Draft notification log schema & audit surfacing (design spike).
+
+---
+
+## 18 November 2025 — Sprint 3 Review & Feedback Consolidation
+
+**Attendance:** All present  
+**TA:** Imgyeong
+
+### Sprint Review (Nov 11 → Nov 18)
+- Demoed the application with stories completed to date.  
+- Implemented: **US 01.01.02**, **US 01.04.02**, **US 01.04.03**, **US 02.03.01**, **US 02.06.02**, **US 02.06.04** (initial), and audit-log draft for **US 03.08.01**.
+
+### TA Feedback (email summary)
+- Addressing feedback, code base, docs, tests, OOD, UI/storyboards, sprint records: **all look good**.  
+- **Backlog:** remove duplicated user story issues; fill missing fields.  
+- **Demo:** great; **clean the database** (test data, orphaned docs).  
+- Tool use: good. _“Good luck with Part 4.”_
+
+### Sprint Planning (next week: Nov 18 → Nov 25)
+- **Entrant (Zain & Salaar)**
+  - **US 01.01.04** — Filter events by interests & availability.  
+  - **US 01.02.02** — Update profile info.  
+  - **US 01.02.03** — View history of registrations (selected/not).  
+  - **US 01.05.05** — Display lottery criteria/guidelines on event page.
+- **Organizer (Basvi & Sanika)**
+  - **US 02.04.01** — Upload event poster.  
+  - **US 02.04.02** — Update event poster.  
+  - **US 02.05.03** — Draw replacement applicant when someone declines/cancels.  
+  - **US 02.07.01 / 02.07.02** — Notify all waitlist / all selected entrants (bulk sends).
+- **Admin (Affan & Swayam)**
+  - **US 03.08.01** — Implement notification logs review UI & filtering.  
+  - **Backlog hygiene & DB cleanup** per TA feedback (remove duplicate issues; prune test/orphan records).
+
+---
+
+## 25 November 2025 — Sprint 4 Review & Finalization Policies
+
+**Attendance:** All present  
+**TA:** Imgyeong
+
+### Sprint Review (Nov 18 → Nov 25)
+- Discussed with TA: **Notification System** scope, **admin removing organizer role** (cascade on events), and **admin deleting entrant profile** (remove from all waitlists).  
+- Implemented this week: **US 01.01.04**, **US 01.02.02**, **US 01.02.03**, **US 01.05.05**, **US 02.04.01**, **US 02.04.02**, **US 02.05.03**, **US 02.07.01/02**, and **US 03.08.01** (review screen + filters).  
+- Backlog deduplication and database cleanup completed.
+
+### TA Notes / Decisions
+- **Cascade rules approved:**  
+  - When **Admin removes Organizer** (or deletes organizer profile), **remove/archive organizer’s events** and related waitlists (export before purge as needed).  
+  - When **Admin deletes Entrant profile**, **remove their spots** from all waitlists and revoke pending invitations.  
+- Notification logs must capture **who/what/when** and delivery result.
+
+### Sprint Planning (next week: Nov 25 → Dec 2 / Final Checkpoint)
+- **Entrant (Zain & Salaar)**
+  - **US 01.02.04** — Delete profile (self-service) with confirmation & cascade to waitlists.  
+  - **US 01.05.01** — Another chance if selected entrant declines (status updates to runner-ups).  
+  - **US 01.06.01** — View event details via **QR scan** (end-to-end test).  
+  - **US 01.06.02** — Sign up from event details page (when eligible).  
+  - **US 01.07.01** — Device-based identification (no username/password).
+- **Organizer (Basvi & Sanika)**
+  - **US 02.02.02** — Map view: where entrants joined from.  
+  - **US 02.02.03** — Toggle geolocation requirement per event.  
+  - **US 02.06.05** — Export final enrolled list (CSV).  
+  - **US 02.07.03** — Notify all **cancelled** entrants (wrap-up comms).
+- **Admin (Affan & Swayam)**
+  - Enforce **cascade policies** in Admin tools (as per decisions above).  
+  - Harden **US 03.08.01** (filters, pagination, export), and add role-change audit events.
+
+**Stretch / Polishing**
+- Empty-state UX, accessibility pass, and final Javadoc/tests coverage uplift.
+
+
+---
+
+
 ## Running List of Completed User Stories (to date)
 
-- **Entrant:** US 01.02.01, US 01.01.03, US 01.01.01, US 01.04.01, US 01.05.02, US 01.05.03, US 01.05.04  
-- **Organizer:** US 02.01.01 (+QR), US 02.01.04, US 02.02.01, US 02.05.02, US 02.05.01, US 02.06.01, US 02.06.03  
-- **Admin:** US 03.04.01, US 03.05.01, US 03.01.01, US 03.02.01, US 03.03.01, US 03.06.01, US 03.07.01
+- **Entrant:** US 01.01.01, US 01.01.02, US 01.01.03, US 01.01.04, US 01.02.01, US 01.02.02, US 01.02.03, US 01.02.04, US 01.04.01, US 01.04.02, US 01.04.03, US 01.05.01, US 01.05.02, US 01.05.03, US 01.05.04, US 01.05.05, US 01.06.01, US 01.06.02, US 01.07.01  
+- **Organizer:** US 02.01.01, US 02.01.04, US 02.02.01, US 02.02.02, US 02.02.03, US 02.03.01, US 02.04.01, US 02.04.02, US 02.05.01, US 02.05.02, US 02.05.03, US 02.06.01, US 02.06.02, US 02.06.03, US 02.06.04, US 02.06.05, US 02.07.01, US 02.07.02, US 02.07.03  
+- **Admin:** US 03.01.01, US 03.02.01, US 03.03.01, US 03.04.01, US 03.05.01, US 03.06.01, US 03.07.01, US 03.08.01
