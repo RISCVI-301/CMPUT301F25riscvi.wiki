@@ -1,1 +1,1 @@
-[![Watch the Demo video](https://youtu.be/bRfwWNBtIe4?si=MWo3yIg9gp05ae-m)
+[![Watch the Demo video](https://www.youtube.com/watch?v=bRfwWNBtIe4)
